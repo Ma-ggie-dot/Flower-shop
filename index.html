@@ -8,36 +8,30 @@
 </head>
 <body>
 
-<header>
-    <h1>🌸 Bloom Flower Shop</h1>
-    <nav>
-        <a href="#products">Flowers</a>
-        <a href="#cart">Cart</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<header class="navbar">
+    <h1>🌸Bloom Flower Shop</h1>
+    <div class="cart-icon" onclick="togglecart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </div>
 </header>
 
 <section class="hero">
-    <h2>Fresh & Beautiful Flowers</h2>
-    <p>Order your favorite flowers easily</p>
+    <h2>Fresh Flowers Delivered to You</h2>
+    <p>Beautiful bouquets for every occasion</p>
 </section>
 
 <section id="products">
     <h2>Available Flowers</h2>
-    <div class="product-container" id="product-list"></div>
+    <div id="product-list" class="product-grid"></div>
 </section>
 
-  <h1>Flower Shop</h1>
 
-  <div id="products"></div>
-
-  <script src="js/script.js"></script>
-
-<section id="cart">
+<section class="cart-section">
     <h2>Your Cart</h2>
-    <ul id="cart-items"></ul>
-    <p id="total">Total: KES 0</p>
+    <div id="cart-items"></div>
+    <h3 id="total"></h3>
 </section>
+
 
 <section id="contact">
     <h2>Contact Us</h2>
@@ -48,6 +42,17 @@
         <button type="submit">Send</button>
     </form>
 </section>
+<div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button onclick="toggleCart()">✖</button>
+    </div>
+
+    <div id="cart-items"></div>
+    <h3 id="total">Total: KES 0</h3>
+</div>
+
+<div id="overlay" onclick="toggleCart()"></div>
 
 <script src="js/script.js"></script>
 </body>
